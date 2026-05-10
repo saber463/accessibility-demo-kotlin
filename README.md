@@ -1,6 +1,6 @@
 # accessibility-demo-kotlin
 
-无障碍辅助 Android 示例项目，当前主应用名为“微光同行”，聚焦语音交互、无障碍引导、系统能力调用与高对比度辅助体验。
+无障碍辅助 Android 示例项目，当前主应用名为微光同行，聚焦语音交互、无障碍引导、系统能力调用与高对比度辅助体验。
 
 ## 项目概览
 - 技术栈：Kotlin、Jetpack Compose、Material 3、CameraX、TextToSpeech、SpeechRecognizer
@@ -73,6 +73,5 @@ npm test
 
 ```bash
 git fetch origin
-git merge FETCH_HEAD --allow-unrelated-histories
 git push -u origin main
 ```
