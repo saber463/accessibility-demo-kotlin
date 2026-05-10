@@ -1,0 +1,41 @@
+*.iml
+.gradle
+/local.properties
+/.idea/
+/.vscode/
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Android generated outputs
+/app/build/
+/app/build_v11/
+/app/build_v11_r2/
+/app/build_v11_r3/
+/app/release/
+
+# Backup and archives
+/backup/
+/docs/DCS.zip
+
+# React Native parallel workspace
+/rn-ui-rework/node_modules/
+/rn-ui-rework/android/
+/rn-ui-rework/ios/
+/rn-ui-rework/.bundle/
+/rn-ui-rework/.metro-health-check*
+/rn-ui-rework/npm-debug.log*
+/rn-ui-rework/yarn-error.log*
+/rn-ui-rework/coverage/
+
+# IDE and OS noise
+Thumbs.db
