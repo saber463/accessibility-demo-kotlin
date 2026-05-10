@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>微光同行真实功能截图</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232f67a1'/%3E%3Cpath d='M32 12c8 0 14 6 14 14 0 10-10 20-14 26C28 46 18 36 18 26c0-8 6-14 14-14zm0 7a7 7 0 100 14 7 7 0 000-14z' fill='white'/%3E%3C/svg%3E" />
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --panel: #ffffff;
+      --line: #d9e2ec;
+      --text: #233142;
+      --sub: #5b6b7b;
+      --primary: #2f67a1;
+      --shadow: 0 18px 40px rgba(35, 49, 66, 0.1);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Microsoft YaHei", "PingFang SC", sans-serif;
+      background: linear-gradient(180deg, #fbfdff 0%, var(--bg) 100%);
+      color: var(--text);
+    }
+    .shell {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 32px 20px 56px;
+    }
+    .hero {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 28px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      margin-bottom: 24px;
+    }
+    .hero h1 {
+      margin: 0 0 10px;
+      font-size: 34px;
+    }
+    .hero p {
+      margin: 0;
+      line-height: 1.8;
+      color: var(--sub);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 26px;
+      padding: 16px;
+      box-shadow: var(--shadow);
+    }
+    .card img {
+      width: 100%;
+      display: block;
+      border-radius: 18px;
+      background: #eef3f8;
+    }
+    .card p {
+      margin: 12px 0 0;
+      line-height: 1.75;
+      color: var(--sub);
+      font-size: 14px;
+    }
+    .card strong {
+      color: var(--text);
+    }
+    @media (max-width: 720px) {
+      .hero h1 { font-size: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="shell">
+    <section class="hero">
+      <h1>微光同行真实功能截图</h1>
+      <p>本页用于本地开发服务器预览，所有图片均来自公开目录 <code>assets/images/</code>，与 <code>README.md</code> 使用同一批压缩版真实截图资源。</p>
+    </section>
+
+    <section class="grid">
+      <article class="card">
+        <img src="../assets/images/feature_启动引导_01.webp" alt="启动引导" />
+        <p><strong>启动引导</strong>：解决首启时识别服务状态不明的问题，通过开屏提示兼容状态、备案信息与重播入口，降低新用户困惑并增强合规可信度。</p>
+      </article>
+      <article class="card">
+        <img src="../assets/images/feature_版本说明_02.webp" alt="版本说明" />
+        <p><strong>版本说明</strong>：解决更新内容分散、版本价值难理解的问题，通过关于页集中呈现升级点与兼容说明，帮助用户快速建立信任并减少重复咨询。</p>
+      </article>
+      <article class="card">
+        <img src="../assets/images/feature_系统开关_03.webp" alt="系统能力开关" />
+        <p><strong>系统能力开关</strong>：解决辅助能力入口分散的问题，通过统一列表集中控制摄像头、转写与朗读，缩短操作路径并提升功能触达效率。</p>
+      </article>
+      <article class="card">
+        <img src="../assets/images/feature_权限状态_04.webp" alt="权限状态" />
+        <p><strong>权限状态</strong>：解决权限缺失后功能失效难排查的问题，通过后台策略步骤引导与实时状态展示，提升自助恢复效率并降低使用流失。</p>
+      </article>
+      <article class="card">
+        <img src="../assets/images/feature_快捷入口_05.webp" alt="快捷入口" />
+        <p><strong>快捷入口</strong>：解决无障碍入口层级深、快捷触达弱的问题，通过磁贴入口与权限向导联动配置，减少学习成本并提高高频功能复用率。</p>
+      </article>
+      <article class="card">
+        <img src="../assets/images/feature_传感器状态_06.webp" alt="传感器状态" />
+        <p><strong>传感器状态</strong>：解决动作感知结果不可见的问题，通过实时数值与拍摄场景同屏展示，增强反馈确定性并支持现场辅助判断。</p>
+      </article>
+      <article class="card">
+        <img src="../assets/images/feature_闪光震动_07.webp" alt="闪光震动" />
+        <p><strong>闪光震动</strong>：解决听障提醒触达不足的问题，通过闪光灯与震动按钮的一屏联动操作，强化多模态提醒能力并提升紧急场景可感知性。</p>
+      </article>
+      <article class="card">
+        <img src="../assets/images/feature_音量联动_08.webp" alt="音量联动" />
+        <p><strong>音量联动</strong>：解决系统音量调节路径长、朗读控制割裂的问题，通过高频能力区直接唤起音量面板，提升语音场景调节效率和连续性。</p>
+      </article>
+    </section>
+  </main>
+</body>
+</html>

@@ -1,4 +1,4 @@
-﻿# GitHub README 展示说明
+# GitHub README 展示说明
 
 ## 1. 目标
 本说明用于记录仓库首页 `README.md` 的展示结构、资源来源和后续维护规范，确保后续继续迭代仓库主页时风格统一、信息完整。
@@ -30,18 +30,23 @@
 - Package 名称
 
 ## 4. 截图区资源来源
-当前仓库尚未整理真机 UI 截图，因此暂用以下资源承接展示：
-1. `docs/图标.jpg`
-2. `docs/prototype-preview.png`
-3. `docs/index-line-count.png`
+当前仓库首页已改为展示公开截图资源，统一来自：
+1. `assets/images/feature_启动引导_01.webp`
+2. `assets/images/feature_版本说明_02.webp`
+3. `assets/images/feature_系统开关_03.webp`
+4. `assets/images/feature_权限状态_04.webp`
+5. `assets/images/feature_快捷入口_05.webp`
+6. `assets/images/feature_传感器状态_06.webp`
+7. `assets/images/feature_闪光震动_07.webp`
+8. `assets/images/feature_音量联动_08.webp`
 
 ## 5. 后续建议
 后续如继续优化 GitHub 首页，建议补充：
-1. Android 真机首页截图
-2. 权限引导页截图
-3. 朗读输入与高亮截图
-4. 快捷设置磁贴截图
-5. RN 底部三栏原型或模拟器截图
+1. 更多正式真机录屏截帧
+2. 会员权益或商业化功能截图
+3. 家属协作与场景模板截图
+4. RN 并行重构页面截图
+5. 截图更新后的压缩记录与替换说明
 
 ## 6. 修改原则
 1. 优先展示当前仓库真实存在的功能与资源。
