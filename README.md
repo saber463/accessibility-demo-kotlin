@@ -1,67 +1,78 @@
-﻿# 项目说明
+﻿﻿# accessibility-demo-kotlin
 
-## 仓库信息
-- GitHub 仓库：`https://github.com/saber463/accessibility-demo-kotlin`
-- 本地默认分支：`main`
-- 当前仓库已在本地初始化 Git，并已绑定远程 `origin`
-- 仓库接入说明见 `docs/github-repo-setup.md`
-- 首次推送说明见 `docs/git-first-push-guide.md`
+无障碍辅助 Android 示例项目，当前主应用名为“微光同行”，聚焦语音交互、无障碍引导、系统能力调用与高对比度辅助体验。
 
-## 当前版本重点
-- 当前可运行版本已升级到 `1.1`。
-- Android 侧已完成 `语音识别兼容性修复`、`UI/UX 升级`、`权限与策略实时状态管理`、`无障碍权限引导`、`高频系统能力开关组`。
-- 语音识别采用双通路：优先 `SpeechRecognizer`，缺失时自动降级到 `RecognizerIntent`。
-- 已补充 `快捷设置磁贴` 入口，可从系统下拉快捷开关区快速进入应用首页。
-- 无障碍未开启时，依赖状态播报的功能会弹出提醒并自动禁用，避免静默失败。
-- 当前构建输出目录已切换为 `app/build_v11_r2/outputs/`，用于绕开 Windows 下旧构建目录文件锁问题。
-- 当前仓库仍为 Android 单工程，尚未包含 iOS 工程文件。
-- 详细设计、验证步骤与风险说明见：
-  - `docs/stage2-v1.1-integrated-upgrade.md`
-  - `docs/feature-list-v1.1.md`
-  - `docs/changelog-v1.1.md`
-  - `docs/ui-walkthrough-v1.1.md`
-  - `docs/compatibility-test-report-v1.1.md`
-  - `docs/system-capability-survey-v1.1.md`
-  - `docs/stage2-real-device-test-report.md`
-  - `docs/android-release-signing-guide.md`
+## 项目概览
+- 技术栈：Kotlin、Jetpack Compose、Material 3、CameraX、TextToSpeech、SpeechRecognizer
+- 当前版本：`1.1`
+- 主包名：`com.weiguangchangxing.tonghang`
+- 仓库地址：`https://github.com/saber463/accessibility-demo-kotlin`
+- 默认分支：`main`
 
-## Android 1.1 核心能力
-- 语音识别兼容检测：嵌入式服务可用时直接识别，仅系统语音面板可用时自动降级。
-- 语音异常兜底：网络超时、服务缺失、权限拒绝、空结果均有友好提示与结构化日志。
-- 实时权限状态：麦克风、摄像头、计步权限与无障碍状态在返回页面后立刻刷新。
-- 后台静默策略引导：提供图文步骤和一键跳转。
-- 无障碍权限向导：首次启动弹窗 + 页面卡片双入口。
-- 高频系统能力：摄像头预览、语音转文字、文本朗读、手电筒、震动、音量面板、快捷设置磁贴、加速度计、陀螺仪、计步器、剪贴板朗读。
-- 功能开关默认全开，并通过本地埋点记录使用率。
-- 启动屏、关于页、更新日志三处已统一显示 `1.1` 版本信息。
+## 已实现能力
+- 语音识别兼容修复：优先 `SpeechRecognizer`，不支持时降级到 `RecognizerIntent`
+- 文本朗读增强：TTS 多引擎兜底、中文语言包提示、男声/女声切换
+- 权限与状态管理：麦克风、摄像头、存储、悬浮窗等状态实时刷新
+- 无障碍引导：首次启动向导、设置页提示、未开启时依赖功能拦截
+- 高频系统能力：摄像头预览、手电筒、震动、音量面板、快捷设置磁贴、剪贴板朗读
+- 传感器能力：加速度计、陀螺仪、计步器状态展示
+- 商业化探索：并行创建 `rn-ui-rework/` 目录用于 React Native 底部三栏 UI 重构实验
 
-## 备案号配置方法
-1. 编辑项目根目录 `备案号.config.json`。
-2. 文件格式如下：
+## 目录结构
+```text
+app/                Android 主工程
+docs/               研发、软著、交付文档
+docs/DCS/           软著申请材料整理目录
+docs/ui-rework/     UI 改版与重构需求文档
+rn-ui-rework/       React Native 0.72 并行重构骨架
+```
+
+## 快速开始
+### Android 主工程
+```bash
+./gradlew.bat testDebugUnitTest
+./gradlew.bat assembleDebug
+```
+
+### React Native 并行工程
+```bash
+cd rn-ui-rework
+npm install
+npm test
+```
+
+## 关键文档
+- 仓库接入说明：`docs/github-repo-setup.md`
+- 首次推送说明：`docs/git-first-push-guide.md`
+- 综合升级说明：`docs/stage2-v1.1-integrated-upgrade.md`
+- 功能清单：`docs/feature-list-v1.1.md`
+- UI 规范：`docs/ui-style-spec-v1.1.md`
+- UI 改版需求：`docs/ui-rework/UI改版需求文档.md`
+- 软著最终包：`docs/DCS/最终提交版/`
+
+## 构建产物
+- Debug APK：`app/build_v11_r3/outputs/apk/debug/app-debug.apk`
+- 历史 AAB / Release 产物见 `app/build_v11*` 输出目录
+
+## 备案号配置
+编辑根目录 `备案号.config.json`：
 
 ```json
 {"recordNumber":"蜀ICP备2026010173号-1"}
 ```
 
-3. 构建时会自动执行 `validateRecordConfig` 与 `syncRecordConfigToAssets`。
-4. 若 `recordNumber` 为空，应用首次启动会提示未备案。
-5. 若需要不重新发版就替换备案号，请将新文件投放到：
-   - `Android/data/com.weiguangchangxing.tonghang/files/runtime-config/备案号.config.json`
+应用构建时会自动校验并同步到运行时资源目录。
 
-## 1.1 构建产物
-- Debug APK：`app/build_v11_r2/outputs/apk/debug/app-debug.apk`
-- Release APK：`app/build_v11_r2/outputs/apk/release/app-release-unsigned.apk`
-- Debug AAB：`app/build_v11_r2/outputs/bundle/debug/app-debug.aab`
-- Release AAB：`app/build_v11_r2/outputs/bundle/release/app-release.aab`
+## 当前已知边界
+- 当前仓库主线仍是 Android 原生工程，不是完整 React Native 商业应用
+- `rn-ui-rework/` 目前是并行 UI 重构骨架，尚未接入真实支付、Firebase SDK 与 CodePush
+- Google Play 预检、真机大规模压测、正式签名发布仍需后续补齐
 
-## 验证建议
-1. 首次冷启动，确认麦克风权限策略符合预期。
-2. 在不支持嵌入式识别的设备上，确认会自动转到系统语音面板兼容模式。
-3. 关闭无障碍后点击状态播报相关入口，确认出现引导弹窗而不是静默失败。
-4. 下拉状态栏编辑快捷开关，确认能看到 `微光同行快捷入口` 并成功拉起应用。
-5. 粘贴多段文本，确认立即触发预览播报并高亮当前段落。
+## 推送说明
+如果你已经完成 GitHub 认证，可执行：
 
-## Release 打包
-- 工程已支持通过 Gradle 属性读取正式签名信息。
-- 签名配置说明见 `docs/android-release-signing-guide.md`。
-- 当前未提交真实 keystore，因此 Release APK 为 unsigned，Release AAB 仅用于构建链路验证。
+```bash
+git fetch origin
+git merge FETCH_HEAD --allow-unrelated-histories
+git push -u origin main
+```
