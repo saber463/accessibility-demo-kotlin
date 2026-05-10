@@ -1,4 +1,4 @@
-﻿import {analyticsEvents} from '../services/analytics';
+﻿﻿import {analyticsEvents} from '../services/analytics';
 
 export const bottomTabs = [
   {key: 'Home', label: '首页', analytics: analyticsEvents.tabHome, badge: 0, redDot: false},

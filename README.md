@@ -1,4 +1,4 @@
-﻿﻿# accessibility-demo-kotlin
+# accessibility-demo-kotlin
 
 无障碍辅助 Android 示例项目，当前主应用名为“微光同行”，聚焦语音交互、无障碍引导、系统能力调用与高对比度辅助体验。
 
